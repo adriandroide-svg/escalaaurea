@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Escala Aurea</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="eyebrow">Herramienta tipografica</p>
+          <h1 data-i18n="title">Escala aurea para tus disenos</h1>
+          <p class="intro" data-i18n="intro">
+            Ingresa un tamano base de fuente y obten la proporcion aurea hacia
+            arriba o hacia abajo al instante.
+          </p>
+        </div>
+
+        <figure class="logo-frame">
+          <img
+            src="./assets/logo.png"
+            alt="Logo de la app Escala Aurea"
+            class="app-logo"
+          />
+        </figure>
+      </section>
+
+      <section class="calculator-card">
+        <div class="controls-header">
+          <div class="field-group">
+            <label for="fontSize" data-i18n="baseLabel">Tamano base</label>
+            <div class="input-row">
+              <input
+                id="fontSize"
+                name="fontSize"
+                type="number"
+                min="0.1"
+                step="0.1"
+                value="16"
+              />
+              <select id="unit" name="unit" aria-label="Unidad">
+                <option value="px">px</option>
+                <option value="pt">pt</option>
+                <option value="rem">rem</option>
+                <option value="em">em</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="live-sample">
+            <p class="live-label" data-i18n="livePreviewLabel">Vista real</p>
+            <div id="heroPreview" class="hero-preview">Aa</div>
+            <p class="live-caption" data-i18n="livePreviewCaption">
+              Esta muestra usa exactamente el tamano que ingreses.
+            </p>
+          </div>
+        </div>
+
+        <div class="results-grid">
+          <article class="result-box">
+            <p class="result-label" data-i18n="downOne">Un paso abajo</p>
+            <strong id="smallerValue">9.89 px</strong>
+            <span data-i18n="downFormula">Tamano base / 1.618</span>
+          </article>
+          <article class="result-box accent">
+            <p class="result-label" data-i18n="baseCard">Tamano base</p>
+            <strong id="baseValue">16.00 px</strong>
+            <span data-i18n="baseReference">Tu referencia actual</span>
+          </article>
+          <article class="result-box">
+            <p class="result-label" data-i18n="upOne">Un paso arriba</p>
+            <strong id="largerValue">25.89 px</strong>
+            <span data-i18n="upFormula">Tamano base x 1.618</span>
+          </article>
+        </div>
+
+        <section class="scale-card">
+          <div class="scale-header">
+            <h2 data-i18n="scaleTitle">Escala tipografica</h2>
+            <p data-i18n="scaleIntro">
+              Desde dos pasos abajo hasta dos pasos arriba.
+            </p>
+          </div>
+          <div id="scaleList" class="scale-list" aria-live="polite"></div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <div class="footer-inner">
+        <p id="footerPhi">Proporcion aurea: 1.61803398875</p>
+        <p id="footerCredit">Creado por Adrian Machado</p>
+        <a href="mailto:adriandroide@gmail.com">adriandroide@gmail.com</a>
+        <a
+          href="https://www.instagram.com/machadoadrian/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Instagram: @machadoadrian
+        </a>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
